@@ -26,7 +26,6 @@ Les droits (qui peut écrire, relire, traduire, publier) sont gérés **dans Git
 | Acteur | Où il agit | Ce qu'il peut faire |
 |---|---|---|
 | **Administrateur WP** | WordPress | Installe le plugin, configure le dépôt, le token et le webhook, lance une synchronisation manuelle. |
-| **Éditeur WP** (optionnel) | WordPress | Lance une synchronisation manuelle, consulte le journal. Pas accès au token. |
 | **Rédacteur** | GitHub | Écrit ou modifie des `.md` sur une branche et ouvre une Pull Request. |
 | **Traducteur** | GitHub | Ajoute ou modifie les fichiers d'une langue (`content/en/…`). Peut être limité à son dossier via `CODEOWNERS`. |
 | **Relecteur / mainteneur du contenu** | GitHub | Relit et fusionne les PR dans la branche publiée (ex. `main`). **Fusionner = publier.** |
